@@ -1,0 +1,9 @@
+// Inspector 프로그램 버전
+//  - 빌드하면 bin\inspector.exe 와 함께 bin\inspector_v<버전>.exe 가 만들어진다 (버전별 실행 파일 보존)
+//  - 이전 버전으로 복원: restore_version.bat <버전>   (예: restore_version.bat 1.0.0)
+//  - 프로그램을 고칠 때마다 아래 버전을 올리고, 변경 내용을 README.txt [버전 기록]에 적는다
+//
+//  1.0.0  최초: rated_65 + QR 판정 (카메라 영상 + 인식 박스)
+//  1.1.0  QR 영상 오른쪽에 트리거 시 마지막 인식 QR 확대 이미지 + 인식 문자열 표시
+#pragma once
+#define INSPECTOR_VERSION "1.1.0"
